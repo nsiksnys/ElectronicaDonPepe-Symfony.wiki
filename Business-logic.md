@@ -1,4 +1,3 @@
-# Business logic
 ## Introduction:
 Electrónica Don Pepe is a small electronics retail business. It has three stores, a warehouse and a few employees.
 
